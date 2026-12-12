@@ -3,3 +3,15 @@ npm-debug.log
 .git
 .gitignore
 README.md
+data
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+**/*.pem
+**/*.key
+*.log
+.DS_Store
+Thumbs.db
